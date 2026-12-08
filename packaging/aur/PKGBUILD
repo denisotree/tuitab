@@ -12,7 +12,7 @@ license=('Apache-2.0')
 depends=()
 makedepends=('rust' 'cargo')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('8df9f4ce85ffa309cd0ac93fda220ced2e9053d9687d014398ebd404cfb58dd9')
 
 prepare() {
     cd "$pkgname-$pkgver"

@@ -20,24 +20,24 @@ class Tuitab < Formula
   on_macos do
     on_arm do
       url "https://github.com/denisotree/tuitab/releases/download/v0.11.4/tuitab-v0.11.4-aarch64-apple-darwin.tar.gz"
-      sha256 "FILL_IN_AFTER_RELEASE"
+      sha256 "fabd45ebc69d93a0aa5fe761c3d8681369816133990da42f30fa09af57b57917"
       version "0.11.4"
     end
     on_intel do
       url "https://github.com/denisotree/tuitab/releases/download/v0.11.4/tuitab-v0.11.4-x86_64-apple-darwin.tar.gz"
-      sha256 "FILL_IN_AFTER_RELEASE"
+      sha256 "d95e3d01e17809e874a19e23983c3dacc5d927ccc386a6da058057b4964ba26c"
       version "0.11.4"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/denisotree/tuitab/releases/download/v0.11.4/tuitab-v0.11.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "FILL_IN_AFTER_RELEASE"
+      sha256 "f253bf7097a6a57d4672683e83be9392d46fe8f10de02de4537894a1026d7d7d"
       version "0.11.4"
     end
     on_intel do
       url "https://github.com/denisotree/tuitab/releases/download/v0.11.4/tuitab-v0.11.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "FILL_IN_AFTER_RELEASE"
+      sha256 "272d76ee8306eb568dad6fbe04ed65972ce747f6a1a29603ff17a00f4be6d0d5"
       version "0.11.4"
     end
   end
