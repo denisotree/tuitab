@@ -50,6 +50,12 @@ fn cargo_audit_runs_weekly_and_keeps_its_schedule_alive() {
         "the schedule is not kept alive"
     );
     assert!(audit.contains("actions: write"));
+    // A step after cargo audit is skipped in the weeks the audit fails.
+    let (_, keepalive) = audit
+        .split_once("\n  keepalive:\n")
+        .expect("keeping the schedule alive is not a job of its own");
+    assert!(keepalive.contains("gh workflow enable audit.yml"));
+    assert!(!keepalive.contains("needs:"));
 
     let ci = read(".github/workflows/ci.yml");
     assert!(ci.contains("uses: ./.github/workflows/audit.yml"));

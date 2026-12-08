@@ -14,7 +14,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      actions: write
     steps:
       - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
@@ -36,10 +35,17 @@ jobs:
             --ignore RUSTSEC-2025-0141 \
             --ignore RUSTSEC-2026-0194 \
             --ignore RUSTSEC-2026-0195
-      # GitHub suspends the schedule of a public repository after 60 days without
-      # activity; enabling the workflow again resets that counter.
-      - name: Keep the schedule alive
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        env:
+
+  # GitHub suspends the schedule of a public repository after 60 days without activity;
+  # enabling the workflow again resets that counter. A job of its own, so that it also
+  # runs in the weeks the audit fails.
+  keepalive:
+    name: Keep the schedule alive
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow enable audit.yml --repo "$GITHUB_REPOSITORY"
