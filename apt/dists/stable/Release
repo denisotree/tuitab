@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 08 Dec 2026 17:01:43 +0000
+Label: tuitab
+Origin: tuitab
+Suite: stable
+MD5Sum:
+ 58d7148c12119d3a409d5954b69a095a             3537 main/binary-amd64/Packages
+ 6d08538dcbec79b0a0b9fff7abe2c3d0             1195 main/binary-amd64/Packages.gz
+ 2ca4360c6e27f3edba763a8a4d16e870             3537 main/binary-arm64/Packages
+ 9f2757a50110c2c7f361b029b738df12             1194 main/binary-arm64/Packages.gz
+SHA1:
+ 26256b9171cde410cfcbd57976628f6c7be2bf34             3537 main/binary-amd64/Packages
+ 867b9b2a28056787e36086532e243b8a12af4e75             1195 main/binary-amd64/Packages.gz
+ 5d1a30ce16f56eac519093b515bb9f2cc66efa08             3537 main/binary-arm64/Packages
+ fb0a89e1efdb0c67352f16d142cfa1606f25fa98             1194 main/binary-arm64/Packages.gz
+SHA256:
+ 3a7203996d2947ba8edfef813f56760c81537663383dd0de85792d1e374683ab             3537 main/binary-amd64/Packages
+ fc1cd39feff9d6e874b0e2dbdf13c0470888bb6ce3c76b5ffe5085132f8d9f02             1195 main/binary-amd64/Packages.gz
+ 65bb35359ba9dd5837fd4a8c83f2fbcb6ed1e630d2f5cf3b513dfbb739a7ba29             3537 main/binary-arm64/Packages
+ 14914d0c1c81d3af7441a182aaa0c468f86b634077e24d96b2379cd1db269437             1194 main/binary-arm64/Packages.gz
+SHA512:
+ 9b5a6d30249479a67cbeaad2357c65154d74ee2f5db011223e344ba3b1a40ce4e2f5ba46942586e2014b956c512b36991ac900fef22affda73bc3b088a42f69c             3537 main/binary-amd64/Packages
+ c6ccc9d87fc4c6f634b76f50d67285ec2218c4326b8ff500d9dff0d983ae10c9d89541ef513d76a87fb050ed696cf3db286a784090e23d0e6fa602771d8fc34f             1195 main/binary-amd64/Packages.gz
+ e1246a70ebadfd78420c640d02682a10b8a16d73f8df295d49cb51381266e34c78ce0996f567220234407a7f81751d85270ff6162dc7dc10d0051d018ed46a90             3537 main/binary-arm64/Packages
+ 0f9d7abe2a002d230a3b121ad23bd5844b60119f8c108ce326b022e13e2343ebced99dc0b8267efb0eefa650ba03ffa0196dfda4bb86ad6ad73749aac2ea8fc0             1194 main/binary-arm64/Packages.gz
