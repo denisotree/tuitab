@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.11.4] - 2026-12-08
+
+### Security
+
+- calamine 0.39, which reads spreadsheets. Before 0.39 a crafted `.xls`, `.xlsb` or `.ods`
+  file could crash tuitab or exhaust memory when opened (RUSTSEC-2026-0628). The same
+  update takes serde_json 1.0.157 (RUSTSEC-2026-0649, RUSTSEC-2026-0650,
+  RUSTSEC-2026-0659) and url 2.5.9 (RUSTSEC-2026-0592), and replaces the yanked
+  pin-project-lite 0.2.17. Nothing else changes: tuitab stays frozen, now at 0.11.4, and
+  development continues as [rowq](https://github.com/denisotree/rowq).
+
 ## [0.11.3] - 2026-11-17
 
 ### Security
@@ -1509,7 +1520,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Non-English keyboard remapping
 - Three binary aliases: `tuitab`, `ttab`, `tt`
 
-[Unreleased]: https://github.com/denisotree/tuitab/compare/v0.11.3...HEAD
+[Unreleased]: https://github.com/denisotree/tuitab/compare/v0.11.4...HEAD
+[0.11.4]: https://github.com/denisotree/tuitab/compare/v0.11.3...v0.11.4
 [0.11.3]: https://github.com/denisotree/tuitab/compare/v0.11.2...v0.11.3
 [0.11.2]: https://github.com/denisotree/tuitab/compare/v0.11.1...v0.11.2
 [0.11.1]: https://github.com/denisotree/tuitab/compare/v0.11.0...v0.11.1

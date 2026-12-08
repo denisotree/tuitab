@@ -1,3 +1,9 @@
+tuitab (0.11.4-1) unstable; urgency=medium
+
+  * Security release: calamine 0.39 (RUSTSEC-2026-0628).
+
+ -- denisotree <denisotree@users.noreply.github.com>  Tue, 08 Dec 2026 12:00:00 +0000
+
 tuitab (0.11.3-1) unstable; urgency=medium
 
   * Security release: quinn-udp 0.5.16 (RUSTSEC-2026-0538).
